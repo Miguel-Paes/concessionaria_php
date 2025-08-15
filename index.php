@@ -16,7 +16,7 @@
                 Adicionar Novo Carro
             </div>
             <div class="card-body">
-                <form action="api_imperativo.php" method="POST">
+                <form action="api_oo.php" method="POST">
                     <input type="hidden" name="acao" value="criar">
                     <div class="row">
                         <div class="col-md-6 mb-3">
